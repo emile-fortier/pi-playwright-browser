@@ -13,7 +13,7 @@
     "extensions": ["./extensions/browser.ts"]
   },
   "dependencies": {
-    "playwright": "^1.62.1"
+    "playwright": "^1.65.2"
   },
   "peerDependencies": {
     "@earendil-works/pi-ai": "*",
