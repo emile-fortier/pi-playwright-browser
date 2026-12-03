@@ -1,8 +1,8 @@
 {
-  "name": "pi-playwright-browser-local",
+  "name": "pi-playwright-browser",
   "version": "1.0.0",
   "private": true,
-  "description": "Local Playwright installation and native browser tool for Pi",
+  "description": "Playwright-powered browser tool extension for Pi",
   "type": "module",
   "scripts": {
     "install-browser": "playwright install chromium",
