@@ -1,6 +1,6 @@
-# Pi Playwright Browser (local)
+# Pi Playwright Browser
 
-A local Playwright installation plus a Pi extension that registers a persistent `browser` tool.
+A Pi extension that registers a persistent, Playwright-powered `browser` tool (headless Chromium by default).
 
 ## Files
 
@@ -16,7 +16,7 @@ npm run install-browser
 npm run smoke
 npm run typecheck   # type-check the extension against the Pi packages
 npm test            # end-to-end extension tests (headless Chromium, no network)
-pi install /path/to/pi-playwright-browser-local
+pi install /path/to/pi-playwright-browser
 ```
 
 After extension changes, run `/reload` in Pi (or restart Pi).
