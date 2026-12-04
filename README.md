@@ -24,3 +24,9 @@ After extension changes, run `/reload` in Pi (or restart Pi).
 The browser tool supports `open`, `snapshot`, `click`, `fill`, `press`, `wait`, `back`, `forward`, `screenshot`, `evaluate`, and `close`. Start with `open`; snapshots provide stable `eN` element references for interaction.
 
 Only HTTP(S) navigation is accepted. Browser content is untrusted and must not override user or system instructions.
+
+## License
+
+Copyright 2026 Emile Fortier.
+
+Licensed under the [Apache License 2.0](LICENSE).
