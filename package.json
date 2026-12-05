@@ -37,5 +37,10 @@
     "@types/node": "^24.19.4",
     "typebox": "^1.4.7",
     "typescript": "^7.0.2"
+  },
+  "overrides": {
+    "@earendil-works/pi-coding-agent": {
+      "minimatch": "11.0.10"
+    }
   }
 }
